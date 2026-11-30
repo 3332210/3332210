@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T11:51:45.208Z",
+  "generatedAt": "2026-11-30T13:29:44.187Z",
   "user": {
     "login": "3332210",
     "name": null,
@@ -43,10 +43,10 @@
       "topics": [],
       "stars": 0,
       "forks": 0,
-      "sizeKb": 211,
+      "sizeKb": 212,
       "license": null,
       "createdAt": "2026-10-03T15:52:11Z",
-      "pushedAt": "2026-11-28T11:40:03Z",
+      "pushedAt": "2026-11-29T11:51:46Z",
       "archived": false
     },
     {
@@ -125,15 +125,10 @@
   "activity": {
     "window": {
       "days": 30,
-      "from": "2026-10-31",
-      "to": "2026-11-29"
+      "from": "2026-11-01",
+      "to": "2026-11-30"
     },
     "series": [
-      {
-        "date": "2026-10-31",
-        "count": 0,
-        "level": 0
-      },
       {
         "date": "2026-11-01",
         "count": 0,
@@ -276,6 +271,11 @@
       },
       {
         "date": "2026-11-29",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-30",
         "count": 0,
         "level": 0
       }
@@ -2110,6 +2110,11 @@
       },
       {
         "date": "2026-11-29",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-30",
         "count": 0,
         "level": 0
       }
