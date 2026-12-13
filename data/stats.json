@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T18:03:21.932Z",
+  "generatedAt": "2026-12-13T17:31:35.663Z",
   "user": {
     "login": "3332210",
     "name": "Inkward",
@@ -43,10 +43,10 @@
       "topics": [],
       "stars": 0,
       "forks": 0,
-      "sizeKb": 233,
+      "sizeKb": 235,
       "license": null,
       "createdAt": "2026-10-03T15:52:11Z",
-      "pushedAt": "2026-12-11T19:25:42Z",
+      "pushedAt": "2026-12-12T18:03:22Z",
       "archived": false
     },
     {
@@ -125,15 +125,10 @@
   "activity": {
     "window": {
       "days": 30,
-      "from": "2026-11-13",
-      "to": "2026-12-12"
+      "from": "2026-11-14",
+      "to": "2026-12-13"
     },
     "series": [
-      {
-        "date": "2026-11-13",
-        "count": 0,
-        "level": 0
-      },
       {
         "date": "2026-11-14",
         "count": 0,
@@ -278,6 +273,11 @@
         "date": "2026-12-12",
         "count": 0,
         "level": 0
+      },
+      {
+        "date": "2026-12-13",
+        "count": 0,
+        "level": 0
       }
     ],
     "summary": {
@@ -288,41 +288,6 @@
     "yearTotal": 18,
     "yearStreak": 4,
     "calendar": [
-      {
-        "date": "2025-12-07",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-08",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-09",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-10",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-11",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-12",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-13",
-        "count": 0,
-        "level": 0
-      },
       {
         "date": "2025-12-14",
         "count": 0,
@@ -2140,6 +2105,11 @@
       },
       {
         "date": "2026-12-12",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-13",
         "count": 0,
         "level": 0
       }
